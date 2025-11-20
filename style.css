@@ -1,0 +1,9 @@
+ body{
+        background-image: url(background.jpg);
+    }
+
+.container{
+    background-color: aliceblue;
+    width: 500px;
+    height: auto;
+}
